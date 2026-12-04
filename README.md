@@ -1,20 +1,9 @@
-# x86-to-C-interface-programming-project
-This project has vector distance calculations as for it's given specs.
 
-The given problem:
+ 1. From each randomized runs I did on the kernel, the values varies a lot due to automated input but the end result is still the same every time.
+   a. For Vector 2^20: Assembly is faster than C by a lot from (1.43 to 2.75) times faster based on my runs
+   b. For Vector 2^24: Assembly is still faster than C by a lot from (1.22 to 2.64) times faster based on my runs
+   c. For Vector 2^28, C is actually faster than Assembly by around (1.10 to 1.79) times faster, this one took so long to compile with each run takes around 30 to 80 seconds to finish
 
-Write the kernel in (1) C program and (2) an x86-64 assembly language.  The kernel must calculate the distances between the coordinate points across two vectors.
-*Required to use functional scalar SIMD registers
-*Required to use functional scalar SIMD floating-point instructions
-Input: Scalar variable n (integer) contains the length of the vector; Vectors X1, X2, Y1, Y2, and Z are single-precision float.
-
-Formula Z[i] = sqrt((X2[i] - X1[i])^2 + (Y2[i] - Y1[i])^2)
-
-Example:
-X1 -> 1.5, 4.0, 3.5, 2.0
-X2 -> 3.0, 2.5, 2.5, 1.0
-Y1 -> 4.0, 3.0, 3.5, 3.0
-Y2 -> 2.0, 2.5, 1.0, 1.5
-
-(answer)
-Z -> 2.5, 1.58113883, 2.692582404, 1.802775638
+ 2. and 3. the correctness, unfortunately I can't change it in time so it will be in a range. it will be in a screenshots in this Github
+    
+ 4. short videos (5-10mins) showing your source code, compilation, and execution of the C and x86-64 program. I'll skip the run time mainly to same time especially when running the 3rd vector and directly show you the result.
